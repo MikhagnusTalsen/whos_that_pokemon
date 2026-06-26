@@ -33,7 +33,6 @@ function fetchPokemon()
   .then(reponse => reponse.json())
   .then(data => 
   {
-    data = data;
     realName = data.name;
     pokemonImg.src = data.sprites.front_default;
     
