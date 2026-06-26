@@ -26,7 +26,6 @@ startBtn.addEventListener("click", () =>
 function fetchPokemon()
 {
   let randomId = Math.floor(Math.random() * 1010) + 1;
-  console.log(randomId);
   let api = `https://pokeapi.co/api/v2/pokemon/${randomId}/`;
 
   fetch(api)
@@ -35,8 +34,6 @@ function fetchPokemon()
   {
     realName = data.name;
     pokemonImg.src = data.sprites.front_default;
-    
-    console.log(data);
     
     pokemonName.readOnly = false;
     startBtn.disabled = false;
